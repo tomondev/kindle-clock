@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Kindle Clock</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="stage">
+    <div id="clock" aria-label="Digital Clock"></div>
+  </div>
+
+  <div id="controls" style="display: none;">
+    <div class="ctrl-row">
+      <span class="ctrl-group">
+        <span class="ctrl-label">TZ:</span>
+        <button type="button" id="btn-tz-minus" class="ctrl-btn">-</button>
+        <span id="tz-display" class="ctrl-val">AUTO</span>
+        <button type="button" id="btn-tz-plus" class="ctrl-btn">+</button>
+        <button type="button" id="btn-tz-auto" class="ctrl-btn">Auto</button>
+      </span>
+      <span class="ctrl-group">
+        <button type="button" id="btn-rotate" class="ctrl-btn">Rotate: 0&deg;</button>
+      </span>
+      <span class="ctrl-group">
+        <button type="button" id="btn-refresh-mode" class="ctrl-btn">Anti-Ghost: 15m</button>
+        <button type="button" id="btn-clean" class="ctrl-btn">Clean</button>
+      </span>
+      <span class="ctrl-group">
+        <button type="button" id="btn-close" class="ctrl-btn">Close</button>
+      </span>
+    </div>
+  </div>
+
+  <div id="flash-overlay"></div>
+
+  <noscript>
+    <div class="noscript-msg">Please enable JavaScript in your Kindle browser settings to run the clock.</div>
+  </noscript>
+
+  <script src="clock.js"></script>
+</body>
+</html>

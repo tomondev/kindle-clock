@@ -1,0 +1,144 @@
+/* Kindle Paperwhite 2nd Gen (WebKit 534 / Safari 5 era) compatible CSS.
+ * No flexbox, no grid, no vw/vh, no CSS variables, no calc(), no transitions. */
+
+html, body {
+  position: relative;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #000000;
+  color: #ffffff;
+  overflow: hidden;
+  font-family: Helvetica, Arial, sans-serif;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+}
+
+#stage {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #000000;
+  overflow: hidden;
+}
+
+#clock {
+  position: absolute;
+  top: 0;
+  left: 0;
+  -webkit-transform-origin: 50% 50%;
+  transform-origin: 50% 50%;
+}
+
+.digit, .colon {
+  position: absolute;
+  top: 0;
+}
+
+.seg {
+  position: absolute;
+  background-color: #ffffff;
+}
+
+.seg-tip {
+  position: absolute;
+  width: 0;
+  height: 0;
+  font-size: 0;
+  line-height: 0;
+  border-style: solid;
+  border-color: transparent;
+}
+
+.colon-dot {
+  position: absolute;
+  background-color: #ffffff;
+}
+
+/* Tap-to-show monochrome controls bar */
+#controls {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #000000;
+  border-top: 2px solid #ffffff;
+  padding: 10px 8px;
+  text-align: center;
+  z-index: 100;
+}
+
+.ctrl-row {
+  line-height: 1.4;
+}
+
+.ctrl-group {
+  display: inline-block;
+  margin: 4px 8px;
+  vertical-align: middle;
+}
+
+.ctrl-label {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: bold;
+  margin-right: 4px;
+  vertical-align: middle;
+}
+
+.ctrl-val {
+  display: inline-block;
+  min-width: 82px;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.ctrl-btn {
+  background-color: #000000;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+  padding: 8px 12px;
+  margin: 0 2px;
+  font-size: 16px;
+  font-weight: bold;
+  font-family: Helvetica, Arial, sans-serif;
+  vertical-align: middle;
+  cursor: pointer;
+  -webkit-appearance: none;
+  border-radius: 0;
+}
+
+.ctrl-btn:active {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+/* Full-screen white flash to clear E-Ink ghosting */
+#flash-overlay {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #ffffff;
+  z-index: 200;
+}
+
+.noscript-msg {
+  color: #ffffff;
+  font-size: 20px;
+  padding: 40px 20px;
+  text-align: center;
+}
